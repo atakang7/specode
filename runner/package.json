@@ -10,6 +10,7 @@
     "node": ">=18.0.0"
   },
   "scripts": {
-    "start": "node run.mjs"
+    "start": "node run.mjs",
+    "test": "node --test"
   }
 }

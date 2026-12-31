@@ -65,6 +65,10 @@ specode/
 ├── cli/                Ink TUI (keyboard-driven terminal interface)
 ├── web/                Vanilla TS browser UI (terminal aesthetic)
 └── runner/             Self-contained Node script — no build step needed
+    ├── run.mjs         CLI entry: argument parsing and the interactive turn loop
+    ├── lib/            One module per concern: config, http, ollama, contract,
+    │                   tree, prompts, storage, terminal
+    └── test/           node:test unit tests (`npm test` inside runner/)
 ```
 
 See [ARCHITECTURE.md](ARCHITECTURE.md) for a detailed breakdown of the engine loop, data model, completeness scoring, and shared subtree hoisting.
