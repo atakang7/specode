@@ -68,7 +68,8 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for a full breakdown.
 | `core/src/prompts/index.ts` | System prompt, output contract, verbosity | Highest — affects every question asked |
 | `core/src/tree/index.ts` | Gap analysis, hoisting, scoring | High — affects spec structure and completeness |
 | `core/src/types/index.ts` | All type definitions | Medium — breaking changes require updates everywhere |
-| `runner/run.mjs` | CLI runner, persistence, streaming | Medium — affects user experience |
+| `runner/run.mjs` | CLI entry point and interactive turn loop | Medium — affects user experience |
+| `runner/lib/*.mjs` | Runner modules: tree, prompts, LLM contract, Ollama client, persistence, terminal output | Medium — tested by `node --test` in `runner/` |
 
 ---
 
